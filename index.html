@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UseDev</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="./css/cabecalho.css">
+<link rel="stylesheet" href="./css/banner.css">
+<link rel="stylesheet" href="./css/categorias.css">
+<link rel="stylesheet" href="./css/promocoes.css">
+<link rel="stylesheet" href="./css/newsletter.css">
+<link rel="stylesheet" href="./css/rodape.css">
+</head>
+<body>
+
+    <header class="cabecalho">
+        <nav class="cabecalho__nav">
+            <ul class="cabecalho__nav_list">
+                <li>
+                    <h1 class="cabecalho__logo">
+                        <img src="assets/icons/logo.svg" alt="logo da user dev">
+                    </h1>
+                </li>
+                <li class="cabecalho__nav_list_item">
+                    <a href="#" class="cabecalho__nav_list_link">
+                        sobre nós
+                    </a>
+                </li>
+                <li class="cabecalho__nav_list_item-input">
+                    <input type="search" id="searche" placeholder="O que você procura ?" class="cabecalho__nav_list_input">
+                    <img src="assets/icons/search.svg" alt="lupa" class="pesquisa-icon">
+                </li>
+
+
+                <li class="cabecalho__nav_list_item">
+                    <a href="#" class="cabecalho__nav_list_link cabecalho__nav_list_link-login">Login</a>
+                </li>
+                <li class="cabecalho__nav_list_item">
+                    <a href="#" class="cabecalho__nav_list_link  cabecalho__nav_list_link-perfil">
+                        <img src="assets/icons/perfil.svg" alt="perfil">
+                    </a>
+                </li>
+                <li class="cabecalho__nav_list_item">
+                    <a href="#" class="cabecalho__nav_list_link  cabecalho__nav_list_link-carrinho">
+                        <img src="assets/icons/carrinho.svg" alt="perfil">
+                    </a>
+                </li>
+            </ul>
+
+        </nav>
+
+    </header>    
+ 
+    <section class="banner">
+        <img class="banner__imagem" src="assets/banner.png" alt="banner da userdev">
+        <div class="banner__container">
+            <h2 class="banner__container-titulo"> Hora de abraçar <span>o seu lado geek!</span></h2>
+            <button class="banner__container-botao">Ver as novidades!</button>
+        </div>
+    </section>
+    <section class="categorias">
+        <h3 class="categorias__titulo">Categorias</h3>
+        <p class="categorias__texto"> De roupas a gadgets tecnologicos temos tudo para atender suas paixoes  e hobbies com estilos e autenticidade.</p>
+       <ul class="categorias__list"> 
+        <li class="categorias__list_item categorias__list_item-roupas">
+            <div class="categorias__list_item_container">
+                <img src="./assets/roupas.png" alt="roupas">
+            </div>
+            <h4 class="categorias__list_item_titulo">Roupas</h4>
+        </li>
+        <li class="categorias__list_item categorias__list_item-decoracao">
+            <div class="categorias__list_item_container">
+                <img src="./assets/decoracao.png" alt="decoracao">
+            </div>
+            <h4 class="categorias__list_item_titulo">Decoração</h4>
+        </li>
+        <li class="categorias__list_item categorias__list_item-canecas">
+            <div class="categorias__list_item_container">
+                <img src="./assets/canecas.png" alt="canecas">
+            </div>
+            <h4 class="categorias__list_item_titulo">Canecas</h4>
+        </li>
+        <li class="categorias__list_item categorias__list_item-acessorios">
+            <div class="categorias__list_item_container">
+                <img src="./assets/acessorios.png" alt="acessorios">
+            </div>
+            <h4 class="categorias__list_item_titulo">acessorios</h4>
+        </li>
+       </ul>
+    
+    </section>
+
+    <section class="promocoes">
+        <h3 class="promocoes__titulo">
+            Promos especiais
+        </h3>
+        <ul class="promocoes__list">
+            <li class="promocoes__list_item">
+                <img src="assets/produtos/abridor.png" alt="abridor de garrafas">
+                <div class="promocoes__list_item_descricao">
+                    <h4>Abridor</h4>
+                    <p>29.90R$</p>
+                </div>
+            </li>
+                <li class="promocoes__list_item">
+                <img src="assets/produtos/mousepad.png" alt="mousepad café">
+                <div class="promocoes__list_item_descricao">
+                    <h4>Mousepad Café</h4>
+                    <p>18,00R$</p>
+                </div>
+            </li>
+                <li class="promocoes__list_item">
+                <img src="assets/produtos/caneca.png" alt="caneca">
+                <div class="promocoes__list_item_descricao">
+                    <h4>Caneca Bug</h4>
+                    <p>28,00R$</p>
+                </div>
+            </li>
+                <li class="promocoes__list_item">
+                <img src="assets/produtos/boné.png" alt="boné 404">
+                <div class="promocoes__list_item_descricao">
+                    <h4>Boné 404</h4>
+                    <p>25,00R$</p>
+                </div>
+            </li>
+                <li class="promocoes__list_item">
+                <img src="assets/produtos/quadro.png" alt="Quadro">
+                <div class="promocoes__list_item_descricao">
+                    <h4>Quadro While</h4>
+                    <p>22,00R$</p>
+                </div>
+            </li>
+                <li class="promocoes__list_item">
+                <img src="assets/produtos/copo.png" alt="Copo Vida de dev">
+                <div class="promocoes__list_item_descricao">
+                    <h4>Copo Vida de dev</h4>
+                    <p>28,00R$</p>
+                </div>
+            </li>
+                <li class="promocoes__list_item">
+                <img src="assets/produtos/camiseta.png" alt="Camiseta Capy">
+                <div class="promocoes__list_item_descricao">
+                    <h4>Camiseta Capy</h4>
+                    <p>28,00R$</p>
+                </div>
+            </li>
+                <li class="promocoes__list_item">
+                <img src="assets/produtos/camisa.png" alt="camisa estagio">
+                <div class="promocoes__list_item_descricao">
+                    <h4>Camiseta estagio</h4>
+                    <p>35,00R$</p>
+                </div>
+            </li>
+        </ul>
+    </section>
+    <section class="pos__rodape">
+        <Div class="pos__rodape__conteudo">
+        <div class="pos__rodape_linha">
+        <h3 class="pos__rodape_titulo">Inscreva-se para ganhar descontos!</h3>
+        <p class="pos__rodape_texto">Cadastre seu email, receba novidades e descontos imperdiveis antes de todo mundo!</p>
+        </div>
+        <div class="pos__rodape_input">
+        <input type="email" class="pos__rodape_input_texto" placeholder="digite seu melhor endereco de email" id="input" >
+        <button class="pos__rodape_botao">Inscreva-se</button>
+        </div>
+        </Div>
+    </section>
+    <footer class="rodape">
+        <div class="rodape__linha">
+            <div class="rodape__coluna rodape__coluna_logo">
+                <img src="assets/icons/logo-verde.svg" alt="usedev logo">
+                <p class="rodape__coluna_logo_texto">
+                  Hora de abraçar o seu lado geek
+                </p>
+            </div>
+            <div class="rodape__coluna">
+                <h5 class="rodape__coluna_titulo">Funcionamento</h5>
+                <ul class="rodape__coluna_list">
+                    <li class="rodape__coluna_list_item">Segunda a sexta - 8 as 18h
+
+                    </li>
+                    <li class="rodape__coluna_list_item">
+                        <a class="rodape__coluna_link" href="mailto:sac@usedeve.com">
+                            sac@usedev.com
+                        </a>
+                    </li>
+                    <li class="rodape_-coluna_list_item">
+                        <a class="rodape__coluna_link" href="tel:+550800541320">
+                            0800 541 320
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="rodape__coluna">
+                <h5 class="rodape__coluna_titulo">Institucional</h5>
+                <nav class="rodape_coluna_nav">
+                    <ul class="rodape__coluna_list">
+                        <li class="rodape__coluna_list_item">
+                            <a class="rodape__coluna_link" href="#">Sobre nós</a>
+                        </li>
+                          <li class="rodape__coluna_list_item">
+                            <a class="rodape__coluna_link" href="#">LGPD- Lei de protecao de dados</a>
+                        </li>
+                          <li class="rodape__coluna_list_item">
+                            <a class="rodape__coluna_link" href="#">Contato</a>
+                        </li>
+                          <li class="rodape__coluna_list_item">
+                            <a class="rodape__coluna_link" href="#">Politica de Privacidade</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="rodape__coluna">
+                <h5 class="rodape__coluna_titulo">Informações</h5>
+                <nav class="rodape_coluna_nav">
+                    <ul class="rodape__coluna_list">
+                        <li class="rodape__coluna_list_item">
+                            <a class="rodape__coluna_link" href="#">Entrega</a>
+                        </li>
+                          <li class="rodape__coluna_list_item">
+                            <a class="rodape__coluna_link" href="#">Garantia</a>
+                        </li>
+                          <li class="rodape__coluna_list_item">
+                            <a class="rodape__coluna_link" href="#">Trocas e devoluções</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>      <div class="rodape__linha">    
+                       <div class="rodape__coluna">
+                        <h5 class="rodape__coluna_titulo">Formas de pagamento</h5>
+                    <ul class="rodape__coluna_list-cartao">
+                        <li class="rodape__coluna_list-item-cartao">
+                            <img src="assets/icons/icon-cartao-visa.svg" alt="visa">
+                        </li>
+                           <li class="rodape__coluna_list-item-cartao">
+                            <img src="assets/icons/icon-cartao-master.svg" alt="master">
+                        </li>
+                           <li class="rodape__coluna_list-item-cartao">
+                            <img src="assets/icons/icon-cartao-elo.svg" alt="elo">
+                        </li>
+                           <li class="rodape__coluna_list-item-cartao">
+                            <img src="assets/icons/icon-cartao-diners.svg" alt="diners">
+                        </li>  
+                           <li class="rodape__coluna_list-item-cartao">
+                            <img src="assets/icons/icon-pix.svg" alt="pix">
+                        </li>
+                    </ul>
+                </div>
+                <div class="rodape__coluna">
+                   <h5 class="rodape__coluna_titulo">Siga as nossas redes</h5>
+                    <ul class="rodape__coluna_list-redes-sociais">
+                        <li class="rodape__coluna_list-item-redes-sociais">
+                            <a href="#">
+                                <img src="assets/icons/whatsapp.svg" alt="whatsApp">
+                            </a>
+                        </li>
+                           <li class="rodape__coluna_list-item-redes-sociais">
+                            <a href="#">
+                                <img src="assets/icons/tiktok.svg" alt="tiktok">
+                            </a>
+                        </li>
+                           <li class="rodape__coluna_list-item-redes-sociais">
+                            <a href="#">
+                                <img src="assets/icons/instagram.svg" alt="Instagram">
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                    
+    </footer>
+</body>
+</html>

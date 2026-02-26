@@ -1,0 +1,58 @@
+.pos__rodape {
+    text-align: center;
+    background-color: #8FFF24;
+    gap: 40px;
+}
+
+.pos__rodape__conteudo{
+    padding: 40px 240px 40px 240px;
+    gap: 40px;
+}
+
+.pos__rodape_titulo{
+  font-family: var(--fonte-titulo);
+  font-weight: 700;
+  font-size: 31px;
+  line-height: 120%;
+  text-align: center;
+}
+
+.pos__rodape_texto {
+    margin-top: 16px;
+    margin-bottom: 24px;
+    font-family: var(--fonte-texto);
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 120%;
+    text-align: center;
+}
+
+.pos__rodape_input{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    gap: 16px;
+
+}
+.pos__rodape_input_texto  {
+    width: 678px;
+    height: 56px;
+    border-radius: 32px;
+    border: 2px;
+    padding: 24px 24px;
+    gap: 10px;
+    font-family: var(--fonte-texto);
+    font-size: 20px;
+    color: #090129;
+    background-color: #8FFF24;
+
+}
+
+.pos__rodape_botao {
+    width: 145px;
+    height: 56px;
+    border-radius: 32px;
+    padding: 16px 24px 16px 24px;
+    background-color: #780bf7;
+    color: white;
+}
